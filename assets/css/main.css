@@ -2086,59 +2086,55 @@ html {
   gap: 18px;
 }
 
-.about-portrait {
+.about-avatar-wrap {
   position: relative;
-  aspect-ratio: 4 / 5;
-  margin: 0;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: 22px;
-  background: var(--background-card);
+  width: clamp(196px, 21vw, 264px);
+  margin-bottom: 14px;
 }
 
-.about-portrait img {
+.about-avatar {
+  aspect-ratio: 1;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 50%;
+  background: #04070f;
+  box-shadow: 0 30px 70px -36px rgba(0, 0, 0, 0.95);
+}
+
+.about-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
-  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  object-position: center;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.about-portrait:hover img {
-  transform: scale(1.03);
-}
-
-.about-portrait::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(4, 8, 18, 0.92) 0%,
-    rgba(4, 8, 18, 0.55) 30%,
-    rgba(4, 8, 18, 0) 62%
-  );
-  pointer-events: none;
+.about-avatar:hover img {
+  transform: scale(1.04);
 }
 
 .about-status {
   position: absolute;
-  top: 16px;
-  left: 16px;
+  bottom: 0;
+  left: 50%;
   z-index: 2;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 12px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 8px 14px;
+  transform: translate(-50%, 50%);
+  border: 1px solid rgba(74, 222, 128, 0.3);
   border-radius: 999px;
-  background: rgba(8, 12, 22, 0.62);
+  background: rgba(8, 13, 24, 0.94);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  color: #e6f7ee;
+  color: #dcfce7;
   font-size: 12px;
   font-weight: 500;
   line-height: 1;
+  white-space: nowrap;
+  box-shadow: 0 12px 30px -16px rgba(0, 0, 0, 0.95);
 }
 
 .about-status-dot {
@@ -2150,33 +2146,29 @@ html {
   box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.22);
 }
 
-.about-person {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 2;
-  padding: 22px;
+.about-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .about-name {
-  margin-bottom: 5px;
-  font-size: 30px;
+  font-size: 26px;
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.15;
   letter-spacing: -0.03em;
-  color: #ffffff;
+  color: var(--foreground);
 }
 
 .about-role {
   font-size: 14px;
-  line-height: 1.4;
-  color: rgba(255, 255, 255, 0.66);
+  line-height: 1.45;
+  color: var(--foreground-secondary);
 }
 
 .about-role strong {
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--foreground);
 }
 
 /* Fatos rápidos */
@@ -2357,6 +2349,11 @@ html {
   border-bottom: 1px solid var(--border-light);
 }
 
+[data-theme="light"] .about-avatar {
+  border-color: rgba(15, 23, 42, 0.1);
+  box-shadow: 0 24px 50px -30px rgba(15, 23, 42, 0.4);
+}
+
 /* Responsivo */
 @media (max-width: 900px) {
   .about-layout {
@@ -2366,10 +2363,6 @@ html {
 
   .about-profile {
     max-width: 440px;
-  }
-
-  .about-portrait {
-    aspect-ratio: 4 / 3;
   }
 }
 
@@ -2386,16 +2379,12 @@ html {
     max-width: none;
   }
 
-  .about-portrait {
-    border-radius: 18px;
-  }
-
-  .about-person {
-    padding: 18px;
+  .about-avatar-wrap {
+    width: 200px;
   }
 
   .about-name {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .about-steps,
