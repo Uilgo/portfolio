@@ -19,7 +19,7 @@ const translations = {
     "hero.tagline.2": "Desenvolvedor Fullstack",
     "hero.tagline.3": "Desenvolvedor React & Vue",
     "hero.description.1":
-      "Transformo ideias em produtos digitais com interfaces modernas e backends em Supabase.",
+      "Transformo ideias em produtos digitais com interfaces modernas e backends sob medida.",
     "hero.description.2":
       "Construo aplicações completas, da interface à arquitetura de dados, com foco em desempenho, código limpo e boa experiência de uso.",
     "hero.btn.projects": "Ver Projetos",
@@ -184,7 +184,7 @@ const translations = {
     "hero.tagline.2": "Fullstack Developer",
     "hero.tagline.3": "React & Vue Developer",
     "hero.description.1":
-      "I turn ideas into digital products with modern interfaces and Supabase backends.",
+      "I turn ideas into digital products with modern interfaces and custom backends.",
     "hero.description.2":
       "I build complete applications, from the interface to the data architecture, focused on performance, clean code and a great user experience.",
     "hero.btn.projects": "View Projects",
