@@ -2207,15 +2207,17 @@ html {
 
 .about-part-title {
   margin-bottom: 20px;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
   color: var(--foreground);
 }
 
-/* Trajetória — linha do tempo vertical */
+/* Trajetória — marcos em linha, com trilho contínuo */
 .about-steps {
-  display: flex;
-  flex-direction: column;
+  --steps-gap: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--steps-gap);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2223,20 +2225,16 @@ html {
 
 .about-step {
   position: relative;
-  padding: 0 0 26px 100px;
-}
-
-.about-step:last-child {
-  padding-bottom: 0;
+  padding-top: 22px;
 }
 
 .about-step::before {
   content: "";
   position: absolute;
-  top: 9px;
-  bottom: -8px;
-  left: 87px;
-  width: 1px;
+  top: 4px;
+  right: calc(-1 * var(--steps-gap));
+  left: 0;
+  height: 1px;
   background: var(--border);
 }
 
@@ -2247,8 +2245,8 @@ html {
 .about-step::after {
   content: "";
   position: absolute;
-  top: 7px;
-  left: 83px;
+  top: 0;
+  left: 0;
   width: 9px;
   height: 9px;
   border-radius: 50%;
@@ -2260,16 +2258,13 @@ html {
 }
 
 .about-step-year {
-  position: absolute;
-  top: 2px;
-  left: 0;
-  width: 76px;
-  text-align: right;
-  white-space: nowrap;
-  font-size: 12.5px;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14.5px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   line-height: 1.4;
+  white-space: nowrap;
   color: var(--foreground-secondary);
 }
 
@@ -2278,41 +2273,38 @@ html {
 }
 
 .about-step p {
-  max-width: 58ch;
+  max-width: 30ch;
   margin: 0;
-  font-size: 14.5px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.6;
   color: var(--foreground-secondary);
   text-wrap: pretty;
 }
 
-/* Stack — tabela de definições */
+/* Stack — grupos em colunas */
 .about-stack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
   margin: 0;
 }
 
 .about-stack-row {
-  display: grid;
-  grid-template-columns: 84px minmax(0, 1fr);
-  gap: 16px;
-  padding: 13px 0;
-}
-
-.about-stack-row + .about-stack-row {
-  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .about-stack-row dt {
-  padding-top: 1px;
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 500;
   color: var(--foreground-secondary);
 }
 
 .about-stack-row dd {
   margin: 0;
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.65;
   color: var(--foreground);
 }
 
@@ -2360,32 +2352,57 @@ html {
     font-size: 18px;
   }
 
-  .about-step {
-    padding: 0 0 24px 88px;
-  }
-
-  .about-step::before {
-    left: 75px;
-  }
-
-  .about-step::after {
-    left: 71px;
-  }
-
-  .about-step-year {
-    width: 64px;
-    font-size: 12px;
-  }
-
-  .about-stack-row {
+  .about-steps {
     grid-template-columns: minmax(0, 1fr);
-    gap: 4px;
+    gap: 0;
+  }
+
+  .about-step {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    column-gap: 14px;
     padding: 14px 0;
   }
 
-  .about-stack-row dt {
+  .about-step + .about-step {
+    border-top: 1px solid var(--border);
+  }
+
+  .about-step:first-child {
     padding-top: 0;
-    font-size: 12px;
+  }
+
+  .about-step:last-child {
+    padding-bottom: 0;
+  }
+
+  .about-step::before,
+  .about-step::after {
+    display: none;
+  }
+
+  .about-step-year {
+    margin: 0;
+    padding-top: 1px;
+    font-size: 12.5px;
+  }
+
+  .about-step p {
+    max-width: none;
+    font-size: 16px;
+  }
+
+  .about-stack {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .about-stack-row {
+    gap: 4px;
+  }
+
+  .about-stack-row dt {
+    font-size: 13px;
   }
 }
 
