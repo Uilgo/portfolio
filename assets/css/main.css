@@ -2088,23 +2088,22 @@ html {
 
 .about-avatar-wrap {
   position: relative;
-  width: clamp(196px, 21vw, 264px);
-  margin-bottom: 14px;
+  width: clamp(212px, 22vw, 288px);
 }
 
 .about-avatar {
   aspect-ratio: 1;
   margin: 0;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid var(--border);
   border-radius: 50%;
-  background: #04070f;
-  box-shadow: 0 30px 70px -36px rgba(0, 0, 0, 0.95);
 }
 
 .about-avatar img {
+  display: block;
   width: 100%;
   height: 100%;
+  border-radius: 50%;
   object-fit: cover;
   object-position: center;
   transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
@@ -2112,38 +2111,6 @@ html {
 
 .about-avatar:hover img {
   transform: scale(1.04);
-}
-
-.about-status {
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 14px;
-  transform: translate(-50%, 50%);
-  border: 1px solid rgba(74, 222, 128, 0.3);
-  border-radius: 999px;
-  background: rgba(8, 13, 24, 0.94);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  color: #dcfce7;
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1;
-  white-space: nowrap;
-  box-shadow: 0 12px 30px -16px rgba(0, 0, 0, 0.95);
-}
-
-.about-status-dot {
-  width: 7px;
-  height: 7px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: #4ade80;
-  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.22);
 }
 
 .about-identity {
@@ -2347,11 +2314,6 @@ html {
   background: #ffffff;
   border-top: 1px solid var(--border-light);
   border-bottom: 1px solid var(--border-light);
-}
-
-[data-theme="light"] .about-avatar {
-  border-color: rgba(15, 23, 42, 0.1);
-  box-shadow: 0 24px 50px -30px rgba(15, 23, 42, 0.4);
 }
 
 /* Responsivo */

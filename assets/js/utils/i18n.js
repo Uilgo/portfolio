@@ -51,7 +51,6 @@ const translations = {
       "Sou <strong>Desenvolvedor Fullstack</strong> com foco em soluções práticas e eficientes. Utilizo IA como ferramenta de apoio para desenvolver sistemas de modo estruturado, componentizado e modularizado.",
     "about.location.country": "Brasil, Rio Grande do Norte",
     "about.location.remote": "Trabalho remoto",
-    "about.location.available": "Disponível para projetos",
     "about.timeline.title": "Trajetória",
     "about.timeline.2025": "2025 – hoje",
     "about.timeline.2025.text":
@@ -214,7 +213,6 @@ const translations = {
       "I am a <strong>Fullstack Developer</strong> focused on practical and efficient solutions. I use AI as a support tool to develop systems in a structured, componentized, and modularized way.",
     "about.location.country": "Brazil, Rio Grande do Norte",
     "about.location.remote": "Remote work",
-    "about.location.available": "Available for projects",
     "about.timeline.title": "Journey",
     "about.timeline.2025": "2025 – now",
     "about.timeline.2025.text":
