@@ -453,64 +453,118 @@
         <!-- Skills Section -->
         <section class="section skills-section" id="skills" aria-labelledby="skills-title">
             <div class="container">
-                <header class="skills-head">
-                    <h2 class="skills-title" id="skills-title" data-i18n="skills.title">Habilidades &amp; Tecnologias
-                    </h2>
-                    <p class="skills-subtitle" data-i18n="skills.subtitle">Tecnologias e ferramentas que utilizo para
-                        criar soluções modernas</p>
-                </header>
+                <div class="skills-head-wrap">
+                    <header class="skills-head">
+                        <h2 class="skills-title" id="skills-title" data-i18n="skills.title">Habilidades &amp; Tecnologias
+                        </h2>
+                        <p class="skills-subtitle" data-i18n="skills.subtitle">As ferramentas que uso para levar um
+                            projeto do design à produção.</p>
+                    </header>
+                    <div class="skills-meta" aria-hidden="true">
+                        <div class="skills-meta-item">
+                            <span class="skills-meta-value">03</span>
+                            <span class="skills-meta-label" data-i18n="skills.meta.areas">áreas de atuação</span>
+                        </div>
+                        <div class="skills-meta-item">
+                            <span class="skills-meta-value">15</span>
+                            <span class="skills-meta-label" data-i18n="skills.meta.techs">tecnologias utilizadas</span>
+                        </div>
+                    </div>
+                </div>
 
                 <div class="skills-categories">
-                    <!-- Frontend -->
-                    <section class="skill-group" aria-labelledby="skills-frontend-title">
-                        <div class="skill-group-head">
-                            <i data-lucide="monitor" aria-hidden="true"></i>
-                            <h3 id="skills-frontend-title" data-i18n="skills.frontend.title">Frontend</h3>
+                    <section class="skill-card skill-card--frontend" aria-labelledby="skills-frontend-title">
+                        <div class="skill-card-head">
+                            <span class="skill-card-icon" aria-hidden="true"><i data-lucide="monitor"></i></span>
+                            <div class="skill-card-text">
+                                <h3 id="skills-frontend-title" data-i18n="skills.frontend.title">Frontend</h3>
+                                <p data-i18n="skills.frontend.desc">Interfaces modernas e responsivas</p>
+                            </div>
+                            <span class="skill-card-index" aria-hidden="true">01</span>
                         </div>
-                        <p class="skill-group-desc" data-i18n="skills.frontend.desc">Interfaces modernas e responsivas
-                        </p>
-                        <ul class="skill-list">
-                            <li>React</li>
-                            <li>Vue</li>
-                            <li>Next.js</li>
-                            <li>Nuxt.js</li>
-                            <li>TypeScript</li>
-                            <li>Tailwind CSS</li>
+                        <ul class="skill-chips">
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>React</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Vue</span></li>
+                            <li><img class="skill-logo skill-logo--invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Next.js</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Nuxt.js</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>TypeScript</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Tailwind CSS</span></li>
                         </ul>
+                        <p class="skill-card-foot" data-i18n="skills.frontend.count">6 tecnologias</p>
                     </section>
 
-                    <!-- Backend & dados -->
-                    <section class="skill-group" aria-labelledby="skills-backend-title">
-                        <div class="skill-group-head">
-                            <i data-lucide="database" aria-hidden="true"></i>
-                            <h3 id="skills-backend-title" data-i18n="skills.backend.title">Backend &amp; dados</h3>
+                    <section class="skill-card skill-card--backend" aria-labelledby="skills-backend-title">
+                        <div class="skill-card-head">
+                            <span class="skill-card-icon" aria-hidden="true"><i data-lucide="database"></i></span>
+                            <div class="skill-card-text">
+                                <h3 id="skills-backend-title" data-i18n="skills.backend.title">Backend &amp; dados</h3>
+                                <p data-i18n="skills.backend.desc">APIs, banco de dados e infraestrutura</p>
+                            </div>
+                            <span class="skill-card-index" aria-hidden="true">02</span>
                         </div>
-                        <p class="skill-group-desc" data-i18n="skills.backend.desc">APIs, banco de dados e
-                            infraestrutura</p>
-                        <ul class="skill-list">
-                            <li>Node.js</li>
-                            <li>PostgreSQL</li>
-                            <li>Supabase</li>
-                            <li>Firebase</li>
-                            <li>REST APIs</li>
+                        <ul class="skill-chips">
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Node.js</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>PostgreSQL</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Supabase</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Firebase</span></li>
+                            <li><i data-lucide="globe" class="skill-logo-icon" aria-hidden="true"></i><span>REST APIs</span></li>
                         </ul>
+                        <p class="skill-card-foot" data-i18n="skills.backend.count">5 tecnologias</p>
                     </section>
 
-                    <!-- Ferramentas -->
-                    <section class="skill-group" aria-labelledby="skills-tools-title">
-                        <div class="skill-group-head">
-                            <i data-lucide="wrench" aria-hidden="true"></i>
-                            <h3 id="skills-tools-title" data-i18n="skills.tools.title">Ferramentas</h3>
+                    <section class="skill-card skill-card--tools" aria-labelledby="skills-tools-title">
+                        <div class="skill-card-head">
+                            <span class="skill-card-icon" aria-hidden="true"><i data-lucide="wrench"></i></span>
+                            <div class="skill-card-text">
+                                <h3 id="skills-tools-title" data-i18n="skills.tools.title">Ferramentas</h3>
+                                <p data-i18n="skills.tools.desc">Do versionamento ao deploy</p>
+                            </div>
+                            <span class="skill-card-index" aria-hidden="true">03</span>
                         </div>
-                        <p class="skill-group-desc" data-i18n="skills.tools.desc">Workflow otimizado</p>
-                        <ul class="skill-list">
-                            <li>Git/GitHub</li>
-                            <li>Vercel</li>
-                            <li>Figma</li>
-                            <li>VS Code</li>
+                        <ul class="skill-chips">
+                            <li><img class="skill-logo skill-logo--invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Git/GitHub</span></li>
+                            <li><img class="skill-logo skill-logo--invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Vercel</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>Figma</span></li>
+                            <li><img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy" decoding="async"><span>VS Code</span></li>
                         </ul>
+                        <p class="skill-card-foot" data-i18n="skills.tools.count">4 tecnologias</p>
                     </section>
                 </div>
+
+                <ol class="skills-flow">
+                        <li class="flow-step">
+                            <div class="flow-step-head">
+                                <span class="flow-step-num" aria-hidden="true">01</span>
+                                <i data-lucide="pen-tool" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-i18n="skills.flow.1.title">Design</h3>
+                            <p data-i18n="skills.flow.1.desc">Protótipo e definição da interface</p>
+                        </li>
+                        <li class="flow-step">
+                            <div class="flow-step-head">
+                                <span class="flow-step-num" aria-hidden="true">02</span>
+                                <i data-lucide="monitor" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-i18n="skills.flow.2.title">Interface</h3>
+                            <p data-i18n="skills.flow.2.desc">Componentes responsivos e acessíveis</p>
+                        </li>
+                        <li class="flow-step">
+                            <div class="flow-step-head">
+                                <span class="flow-step-num" aria-hidden="true">03</span>
+                                <i data-lucide="database" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-i18n="skills.flow.3.title">Backend &amp; dados</h3>
+                            <p data-i18n="skills.flow.3.desc">APIs, autenticação e banco de dados</p>
+                        </li>
+                        <li class="flow-step">
+                            <div class="flow-step-head">
+                                <span class="flow-step-num" aria-hidden="true">04</span>
+                                <i data-lucide="rocket" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-i18n="skills.flow.4.title">Deploy</h3>
+                            <p data-i18n="skills.flow.4.desc">Publicação, preview e monitoramento</p>
+                        </li>
+                </ol>
             </div>
         </section>
 
