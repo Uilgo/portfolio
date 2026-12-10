@@ -1478,7 +1478,7 @@ html {
   margin-bottom: var(--space-8);
   line-height: 1.8;
   min-height: 100px;
-  text-align: justify;
+  text-align: left;
 }
 
 @media (min-width: 1024px) {

@@ -18,8 +18,10 @@ const translations = {
     "hero.tagline.1": "Desenvolvedor Frontend",
     "hero.tagline.2": "Desenvolvedor Fullstack",
     "hero.tagline.3": "Desenvolvedor React & Vue",
-    "hero.description":
-      "Transformo ideias em soluções digitais com Frontend moderno, Backend com Supabase e desenvolvimento assistido por IA. Experiência em criar interfaces e sistemas completos que conectam tecnologia e experiência do usuário. 🚀",
+    "hero.description.1":
+      "Transformo ideias em produtos digitais com interfaces modernas e backends em Supabase.",
+    "hero.description.2":
+      "Construo aplicações completas, da interface à arquitetura de dados, com foco em desempenho, código limpo e boa experiência de uso.",
     "hero.btn.projects": "Ver Projetos",
     "hero.btn.cv": "Baixar CV",
     "hero.btn.contact": "Contato",
@@ -37,10 +39,10 @@ const translations = {
     "hero.card.status.1": "Freelance",
     "hero.card.status.2": "Remoto",
     "hero.card.status.3": "Tempo integral",
-    "hero.card.ia.title": "IA Dev",
-    "hero.card.ia.1": "Código componentizado",
-    "hero.card.ia.2": "Arquitetura modular",
-    "hero.card.ia.3": "Code review assistido",
+    "hero.card.quality.title": "Qualidade",
+    "hero.card.quality.1": "Código componentizado",
+    "hero.card.quality.2": "Arquitetura modular",
+    "hero.card.quality.3": "Revisão de código",
 
     // About Section
     "about.title": "Sobre mim",
@@ -181,8 +183,10 @@ const translations = {
     "hero.tagline.1": "Frontend Developer",
     "hero.tagline.2": "Fullstack Developer",
     "hero.tagline.3": "React & Vue Developer",
-    "hero.description":
-      "I transform ideas into digital solutions with modern Frontend, Supabase Backend and AI-assisted development. Experience in creating interfaces and complete systems that connect technology and user experience. 🚀",
+    "hero.description.1":
+      "I turn ideas into digital products with modern interfaces and Supabase backends.",
+    "hero.description.2":
+      "I build complete applications, from the interface to the data architecture, focused on performance, clean code and a great user experience.",
     "hero.btn.projects": "View Projects",
     "hero.btn.cv": "Download CV",
     "hero.btn.contact": "Contact",
@@ -200,10 +204,10 @@ const translations = {
     "hero.card.status.1": "Freelance",
     "hero.card.status.2": "Remote",
     "hero.card.status.3": "Full-time",
-    "hero.card.ia.title": "AI Dev",
-    "hero.card.ia.1": "Componentized code",
-    "hero.card.ia.2": "Modular architecture",
-    "hero.card.ia.3": "Assisted code review",
+    "hero.card.quality.title": "Quality",
+    "hero.card.quality.1": "Componentized code",
+    "hero.card.quality.2": "Modular architecture",
+    "hero.card.quality.3": "Code review",
 
     // About Section
     "about.title": "About me",
