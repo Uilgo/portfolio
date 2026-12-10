@@ -2206,107 +2206,114 @@ html {
 }
 
 .about-part-title {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 18px;
-  font-size: 11.5px;
+  margin-bottom: 20px;
+  font-size: 15px;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--foreground-secondary);
+  color: var(--foreground);
 }
 
-.about-part-title::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--border);
-}
-
-/* Trajetória */
+/* Trajetória — linha do tempo vertical */
 .about-steps {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .about-step {
   position: relative;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
+  padding: 0 0 26px 100px;
+}
+
+.about-step:last-child {
+  padding-bottom: 0;
 }
 
 .about-step::before {
   content: "";
   position: absolute;
-  top: -3px;
-  left: 0;
-  width: 6px;
-  height: 6px;
+  top: 9px;
+  bottom: -8px;
+  left: 87px;
+  width: 1px;
+  background: var(--border);
+}
+
+.about-step:last-child::before {
+  display: none;
+}
+
+.about-step::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 83px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   background: var(--primary);
 }
 
+.about-step--current::after {
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+}
+
 .about-step-year {
-  display: block;
-  margin-bottom: 6px;
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 76px;
+  text-align: right;
+  white-space: nowrap;
   font-size: 12.5px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+  color: var(--foreground-secondary);
+}
+
+.about-step--current .about-step-year {
   color: var(--primary);
 }
 
 .about-step p {
-  max-width: 26ch;
-  font-size: 13.5px;
-  line-height: 1.6;
+  max-width: 58ch;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
   color: var(--foreground-secondary);
   text-wrap: pretty;
 }
 
-/* Stack */
+/* Stack — tabela de definições */
 .about-stack {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  margin: 0;
 }
 
-.about-stack-group {
-  padding-top: 14px;
+.about-stack-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 16px;
+  padding: 13px 0;
+}
+
+.about-stack-row + .about-stack-row {
   border-top: 1px solid var(--border);
 }
 
-.about-stack-group dt {
-  margin-bottom: 8px;
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--foreground-secondary);
-}
-
-.about-stack-group dd {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 2px 0;
-  margin: 0;
+.about-stack-row dt {
+  padding-top: 1px;
   font-size: 13px;
-  line-height: 1.65;
-  color: var(--foreground);
-  text-wrap: pretty;
-}
-
-.about-stack-group dd span {
-  white-space: nowrap;
-}
-
-.about-stack-group dd span:not(:last-child)::after {
-  content: "·";
-  margin: 0 7px;
+  font-weight: 500;
   color: var(--foreground-secondary);
-  opacity: 0.6;
+}
+
+.about-stack-row dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--foreground);
 }
 
 /* Tema claro */
@@ -2349,18 +2356,36 @@ html {
     font-size: 24px;
   }
 
-  .about-steps,
-  .about-stack {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-  }
-
   .about-lead {
     font-size: 18px;
   }
 
-  .about-step p {
-    max-width: none;
+  .about-step {
+    padding: 0 0 24px 88px;
+  }
+
+  .about-step::before {
+    left: 75px;
+  }
+
+  .about-step::after {
+    left: 71px;
+  }
+
+  .about-step-year {
+    width: 64px;
+    font-size: 12px;
+  }
+
+  .about-stack-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 14px 0;
+  }
+
+  .about-stack-row dt {
+    padding-top: 0;
+    font-size: 12px;
   }
 }
 
