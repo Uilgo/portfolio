@@ -2557,14 +2557,10 @@ html {
   min-width: 0;
   padding: 28px;
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 1px solid color-mix(in srgb, var(--skill-accent) 26%, var(--border));
   border-radius: var(--radius-2xl);
   background: var(--background-card);
-  background: linear-gradient(
-    165deg,
-    color-mix(in srgb, var(--skill-accent) 7%, var(--background-card)) 0%,
-    var(--background-card) 58%
-  );
+  background: color-mix(in srgb, var(--skill-accent) 14%, var(--section-bg-primary));
   transition:
     transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.25s cubic-bezier(0.22, 1, 0.36, 1),
@@ -2588,8 +2584,16 @@ html {
 
 .skill-card:hover {
   transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--skill-accent) 45%, var(--border));
+  border-color: color-mix(in srgb, var(--skill-accent) 55%, var(--border));
   box-shadow: var(--shadow-lg);
+}
+
+[data-theme="light"] .skill-card {
+  background: color-mix(in srgb, var(--skill-accent) 8%, #ffffff);
+}
+
+[data-theme="light"] .skills-flow {
+  background: color-mix(in srgb, var(--primary) 6%, #ffffff);
 }
 
 .skill-card--frontend {
@@ -2675,9 +2679,9 @@ html {
   gap: 10px;
   min-width: 0;
   padding: 10px 12px;
-  border: 1px solid var(--border);
+  border: 1px solid color-mix(in srgb, var(--skill-accent) 30%, var(--border));
   border-radius: var(--radius-lg);
-  background: color-mix(in srgb, var(--foreground) 3%, transparent);
+  background: transparent;
   transition:
     transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.22s cubic-bezier(0.22, 1, 0.36, 1),
@@ -2686,8 +2690,8 @@ html {
 
 .skill-chips li:hover {
   transform: translateY(-2px);
-  border-color: color-mix(in srgb, var(--skill-accent) 55%, var(--border));
-  background: color-mix(in srgb, var(--skill-accent) 9%, transparent);
+  border-color: color-mix(in srgb, var(--skill-accent) 65%, var(--border));
+  background: color-mix(in srgb, var(--skill-accent) 14%, transparent);
 }
 
 .skill-logo {
@@ -2730,9 +2734,10 @@ html {
   gap: 24px;
   margin: 24px 0 0;
   padding: 28px;
-  border: 1px solid var(--border);
+  border: 1px solid color-mix(in srgb, var(--primary) 26%, var(--border));
   border-radius: var(--radius-2xl);
   background: var(--background-card);
+  background: color-mix(in srgb, var(--primary) 10%, var(--section-bg-primary));
   list-style: none;
 }
 
