@@ -2557,7 +2557,6 @@ html {
   min-width: 0;
   padding: 28px;
   overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--skill-accent) 26%, var(--border));
   border-radius: var(--radius-2xl);
   background: var(--background-card);
   background: color-mix(in srgb, var(--skill-accent) 14%, var(--section-bg-primary));
@@ -2570,7 +2569,6 @@ html {
 
 .skill-card:hover {
   transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--skill-accent) 55%, var(--border));
   box-shadow: var(--shadow-lg);
 }
 
@@ -2720,7 +2718,6 @@ html {
   gap: 24px;
   margin: 24px 0 0;
   padding: 28px;
-  border: 1px solid color-mix(in srgb, var(--primary) 26%, var(--border));
   border-radius: var(--radius-2xl);
   background: var(--background-card);
   background: color-mix(in srgb, var(--primary) 10%, var(--section-bg-primary));
