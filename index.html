@@ -353,169 +353,119 @@
         <!-- About Section -->
         <section class="section about-section" id="about" aria-labelledby="about-title">
             <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="about-title" data-i18n="about.title">Sobre Mim</h2>
-                    <p class="section-subtitle" data-i18n="about.subtitle">Conheça um pouco mais sobre minha trajetória e experiência</p>
-                </div>
+                <header class="about-head">
+                    <h2 class="about-title" id="about-title" data-i18n="about.title">Sobre mim</h2>
+                    <p class="about-subtitle" data-i18n="about.subtitle">
+                        Quem sou, o que já construí e as ferramentas que uso no dia a dia.
+                    </p>
+                </header>
 
-                <div class="about-bento">
-                    <!-- 1. Profile Hero Card -->
-                    <div class="about-card about-card--profile">
-                        <!-- Top: avatar + status badge -->
-                        <div class="about-profile-top">
-                            <div class="about-avatar-wrap">
-                                <img src="assets/images/igor-profiles.webp" alt="Igor Elias" class="about-avatar-img" width="195" height="195" loading="lazy">
-                                <div class="about-avatar-glow" aria-hidden="true"></div>
-                            </div>
-                            <div class="about-profile-top-right">
-                                <div class="about-status-badge">
-                                    <span class="about-status-dot"></span>
-                                    <span data-i18n="about.location.available">Disponível para projetos</span>
-                                </div>
+                <div class="about-layout">
+                    <aside class="about-profile">
+                        <figure class="about-portrait">
+                            <img src="assets/images/igor-profiles.webp" alt="Retrato de Igor Elias" width="480"
+                                height="480" loading="lazy">
+                            <span class="about-status">
+                                <span class="about-status-dot"></span>
+                                <span data-i18n="about.location.available">Disponível para projetos</span>
+                            </span>
+                            <figcaption class="about-person">
                                 <h3 class="about-name">Igor Elias</h3>
-                                <p class="about-role" data-i18n="about.role" data-i18n-html>Desenvolvedor <strong>Fullstack</strong></p>
-                                <div class="about-quick-tags">
-                                    <span class="about-tag"><i data-lucide="map-pin"></i><span data-i18n="about.location.country">Brasil, Rio Grande do Norte</span></span>
-                                    <span class="about-tag"><i data-lucide="wifi"></i><span data-i18n="about.location.remote">Trabalho remoto</span></span>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Divider -->
-                        <div class="about-profile-divider"></div>
-                        <!-- Bio -->
-                        <div class="about-profile-bio">
-                            <p data-i18n="about.text.1" data-i18n-html>
-                                Sou <strong>Desenvolvedor Fullstack</strong> com foco em soluções práticas e eficientes. Utilizo IA como ferramenta de apoio para desenvolver sistemas de modo estruturado, componentizado e modularizado.
-                            </p>
-                        </div>
-                    </div>
+                                <p class="about-role" data-i18n="about.role" data-i18n-html>Desenvolvedor
+                                    <strong>Fullstack</strong></p>
+                            </figcaption>
+                        </figure>
 
-                    <!-- 2. Timeline Card -->
-                    <div class="about-card about-card--timeline">
-                        <div class="about-card-title-wrap">
-                            <div class="about-card-icon about-card-icon--purple">
-                                <i data-lucide="calendar"></i>
-                            </div>
-                            <div>
-                                <h3 class="about-card-title" data-i18n="about.timeline.title">Timeline de Carreira</h3>
-                                <p class="about-card-subtitle" data-i18n="about.timeline.subtitle">Principais marcos profissionais</p>
-                            </div>
-                        </div>
-                        <div class="about-timeline">
-                            <div class="about-timeline-item">
-                                <div class="about-timeline-dot"></div>
-                                <div class="about-timeline-content">
-                                    <span class="about-timeline-year" data-i18n="about.timeline.2025">2025 - Presente</span>
-                                    <p class="about-timeline-text" data-i18n="about.timeline.2025.text">Desenvolvimento Fullstack moderno &amp; IA Estruturada e Modularizada</p>
-                                </div>
-                            </div>
-                            <div class="about-timeline-item">
-                                <div class="about-timeline-dot"></div>
-                                <div class="about-timeline-content">
-                                    <span class="about-timeline-year" data-i18n="about.timeline.2023">2023</span>
-                                    <p class="about-timeline-text" data-i18n="about.timeline.2023.text">Experiência prática prévia com No-Code e prototipagem ágil</p>
-                                </div>
-                            </div>
-                            <div class="about-timeline-item">
-                                <div class="about-timeline-dot"></div>
-                                <div class="about-timeline-content">
-                                    <span class="about-timeline-year" data-i18n="about.timeline.2021">2021</span>
-                                    <p class="about-timeline-text" data-i18n="about.timeline.2021.text">Início da trajetória tecnológica com JavaScript e o ecossistema Frontend</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 3. Journey & Stack Card -->
-                    <div class="about-card about-card--journey">
-                        <div class="about-card-title-wrap">
-                            <div class="about-card-icon about-card-icon--blue">
-                                <i data-lucide="sparkles"></i>
-                            </div>
-                            <div>
-                                <h3 class="about-card-title" data-i18n="about.journey.title">Evolução &amp; Stack Atual</h3>
-                                <p class="about-card-subtitle" data-i18n="about.journey.subtitle">Arquitetura Fullstack High-Code &amp; IA</p>
-                            </div>
-                        </div>
-                        <ul class="about-journey-list">
-                            <li class="about-journey-item">
-                                <span class="about-journey-bullet">✦</span>
-                                <div class="about-journey-content">
-                                    <strong data-i18n="about.journey.1.title">Frontend Moderno:</strong>
-                                    <span data-i18n="about.journey.1.desc">Aplicações com React, Next.js, Vue, Nuxt e Tailwind CSS.</span>
-                                </div>
+                        <ul class="about-facts">
+                            <li>
+                                <i data-lucide="map-pin" aria-hidden="true"></i>
+                                <span data-i18n="about.location.country">Brasil, Rio Grande do Norte</span>
                             </li>
-                            <li class="about-journey-item">
-                                <span class="about-journey-bullet">✦</span>
-                                <div class="about-journey-content">
-                                    <strong data-i18n="about.journey.2.title">Backend &amp; Banco de Dados:</strong>
-                                    <span data-i18n="about.journey.2.desc">APIs e regras em Node.js, PostgreSQL e Supabase.</span>
-                                </div>
-                            </li>
-                            <li class="about-journey-item">
-                                <span class="about-journey-bullet">✦</span>
-                                <div class="about-journey-content">
-                                    <strong data-i18n="about.journey.3.title">Arquitetura &amp; IA:</strong>
-                                    <span data-i18n="about.journey.3.desc">Sistemas componentizados, modulares e escaláveis com IA.</span>
-                                </div>
+                            <li>
+                                <i data-lucide="wifi" aria-hidden="true"></i>
+                                <span data-i18n="about.location.remote">Trabalho remoto</span>
                             </li>
                         </ul>
-                        <div class="about-stack-pills">
-                            <span class="about-stack-pill">React &middot; Next.js</span>
-                            <span class="about-stack-pill">Vue &middot; Nuxt</span>
-                            <span class="about-stack-pill">Node.js &middot; APIs</span>
-                            <span class="about-stack-pill">Supabase &middot; Postgres</span>
-                            <span class="about-stack-pill">Tailwind CSS</span>
-                            <span class="about-stack-pill" data-i18n="about.journey.pill.ia">IA Modular</span>
-                        </div>
-                    </div>
 
-                    <!-- 4. Values / Pillars Card -->
-                    <div class="about-card about-card--values">
-                        <div class="about-card-title-wrap">
-                            <div class="about-card-icon about-card-icon--emerald">
-                                <i data-lucide="shield-check"></i>
-                            </div>
-                            <div>
-                                <h3 class="about-card-title" data-i18n="about.values.title">Valores &amp; Princípios</h3>
-                                <p class="about-card-subtitle" data-i18n="about.values.subtitle">Diretrizes em cada linha de código</p>
-                            </div>
-                        </div>
-                        <div class="about-values-grid">
-                            <div class="about-val-item">
-                                <div class="about-val-icon about-val-icon--purple"><i data-lucide="heart"></i></div>
-                                <div>
-                                    <h4 data-i18n="about.value.empathy">Empatia</h4>
-                                    <p data-i18n="about.value.empathy.desc">Sempre penso na experiência do usuário final</p>
-                                </div>
-                            </div>
-                            <div class="about-val-item">
-                                <div class="about-val-icon about-val-icon--blue"><i data-lucide="users"></i></div>
-                                <div>
-                                    <h4 data-i18n="about.value.collaboration">Colaboração</h4>
-                                    <p data-i18n="about.value.collaboration.desc">Trabalho em equipe para alcançar os melhores resultados</p>
-                                </div>
-                            </div>
-                            <div class="about-val-item">
-                                <div class="about-val-icon about-val-icon--orange"><i data-lucide="graduation-cap"></i></div>
-                                <div>
-                                    <h4 data-i18n="about.value.learning">Aprendizado</h4>
-                                    <p data-i18n="about.value.learning.desc">Sempre em busca de novas tecnologias e conhecimentos</p>
-                                </div>
-                            </div>
-                            <div class="about-val-item">
-                                <div class="about-val-icon about-val-icon--yellow"><i data-lucide="star"></i></div>
-                                <div>
-                                    <h4 data-i18n="about.value.excellence">Excelência</h4>
-                                    <p data-i18n="about.value.excellence.desc">Compromisso com qualidade em cada linha de código</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                        <a class="about-cta" href="#contato">
+                            <span data-i18n="about.cta">Vamos conversar</span>
+                            <span class="about-cta-arrow" aria-hidden="true">→</span>
+                        </a>
+                    </aside>
 
+                    <div class="about-story">
+                        <p class="about-lead" data-i18n="about.text.1" data-i18n-html>
+                            Sou <strong>Desenvolvedor Fullstack</strong> com foco em soluções práticas e eficientes.
+                            Utilizo IA como ferramenta de apoio para desenvolver sistemas de modo estruturado,
+                            componentizado e modularizado.
+                        </p>
+
+                        <section class="about-part" aria-labelledby="about-journey-title">
+                            <h3 class="about-part-title" id="about-journey-title" data-i18n="about.timeline.title">
+                                Trajetória</h3>
+
+                            <ol class="about-steps">
+                                <li class="about-step">
+                                    <span class="about-step-year" data-i18n="about.timeline.2021">2021</span>
+                                    <p data-i18n="about.timeline.2021.text">Início da trajetória tecnológica com
+                                        JavaScript e o ecossistema Frontend</p>
+                                </li>
+                                <li class="about-step">
+                                    <span class="about-step-year" data-i18n="about.timeline.2023">2023</span>
+                                    <p data-i18n="about.timeline.2023.text">Experiência prática prévia com No-Code e
+                                        prototipagem ágil</p>
+                                </li>
+                                <li class="about-step">
+                                    <span class="about-step-year" data-i18n="about.timeline.2025">2025 – hoje</span>
+                                    <p data-i18n="about.timeline.2025.text">Desenvolvimento Fullstack moderno &amp; IA
+                                        Estruturada e Modularizada</p>
+                                </li>
+                            </ol>
+                        </section>
+
+                        <section class="about-part" aria-labelledby="about-stack-title">
+                            <h3 class="about-part-title" id="about-stack-title" data-i18n="about.stack.title">Stack
+                            </h3>
+
+                            <dl class="about-stack">
+                                <div class="about-stack-group">
+                                    <dt data-i18n="about.stack.frontend">Frontend</dt>
+                                    <dd class="about-tech">
+                                        <span>React</span>
+                                        <span>Next.js</span>
+                                        <span>Vue</span>
+                                        <span>Nuxt</span>
+                                        <span>Tailwind CSS</span>
+                                        <span>TypeScript</span>
+                                    </dd>
+                                </div>
+                                <div class="about-stack-group">
+                                    <dt data-i18n="about.stack.backend">Backend</dt>
+                                    <dd class="about-tech">
+                                        <span>Node.js</span>
+                                        <span>PostgreSQL</span>
+                                        <span>Supabase</span>
+                                        <span>Firebase</span>
+                                        <span>REST APIs</span>
+                                    </dd>
+                                </div>
+                                <div class="about-stack-group">
+                                    <dt data-i18n="about.stack.tools">Ferramentas</dt>
+                                    <dd class="about-tech">
+                                        <span>Git</span>
+                                        <span>GitHub</span>
+                                        <span>Vercel</span>
+                                        <span>Figma</span>
+                                        <span>VS Code</span>
+                                    </dd>
+                                </div>
+                            </dl>
+                        </section>
+                    </div>
                 </div>
             </div>
         </section>
+
         <!-- Skills Section -->
         <section class="section skills-section" id="skills" aria-labelledby="skills-title">
             <div class="container">
@@ -790,7 +740,7 @@
 
                             <div class="contact-card contact-card-purple">
                                 <div class="contact-card-icon">
-                                    <i data-lucide="map-pin"></i>
+                                    <i data-lucide="map-pin" aria-hidden="true"></i>
                                 </div>
                                 <div class="contact-card-content">
                                     <h4 data-i18n="contact.location">Localização</h4>
