@@ -48,13 +48,13 @@ const translations = {
       "Quem sou, o que já construí e as ferramentas que uso no dia a dia.",
     "about.role": "Desenvolvedor <strong>Fullstack</strong>",
     "about.text.1":
-      "Sou <strong>Desenvolvedor Fullstack</strong> com foco em soluções práticas e eficientes. Utilizo IA como ferramenta de apoio para desenvolver sistemas de modo estruturado, componentizado e modularizado.",
+      "Sou <strong>Desenvolvedor Fullstack</strong> e transformo ideias em soluções práticas e eficientes. Construo sistemas com arquitetura modular, código limpo e foco em desempenho e manutenção.",
     "about.location.country": "Brasil, Rio Grande do Norte",
     "about.location.remote": "Trabalho remoto",
     "about.timeline.title": "Trajetória",
     "about.timeline.2025": "2025 – hoje",
     "about.timeline.2025.text":
-      "Desenvolvimento fullstack moderno com IA estruturada e código modular",
+      "Desenvolvimento fullstack com arquitetura modular, código limpo e foco em desempenho",
     "about.timeline.2023": "2023",
     "about.timeline.2023.text":
       "Experiência prática prévia com No-Code e prototipagem ágil",
@@ -210,13 +210,13 @@ const translations = {
     "about.subtitle": "Who I am, what I've built and the tools I use every day.",
     "about.role": "<strong>Fullstack</strong> Developer",
     "about.text.1":
-      "I am a <strong>Fullstack Developer</strong> focused on practical and efficient solutions. I use AI as a support tool to develop systems in a structured, componentized, and modularized way.",
+      "I am a <strong>Fullstack Developer</strong> who turns ideas into practical, efficient solutions. I build systems with modular architecture, clean code and a focus on performance and maintainability.",
     "about.location.country": "Brazil, Rio Grande do Norte",
     "about.location.remote": "Remote work",
     "about.timeline.title": "Journey",
     "about.timeline.2025": "2025 – now",
     "about.timeline.2025.text":
-      "Modern fullstack development with structured AI and modular code",
+      "Fullstack development with modular architecture, clean code and a focus on performance",
     "about.timeline.2023": "2023",
     "about.timeline.2023.text":
       "Previous practical experience with No-Code and agile prototyping",
