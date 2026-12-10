@@ -453,140 +453,67 @@
         <!-- Skills Section -->
         <section class="section skills-section" id="skills" aria-labelledby="skills-title">
             <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="skills-title" data-i18n="skills.title">Habilidades &amp; Tecnologias
+                <header class="skills-head">
+                    <h2 class="skills-title" id="skills-title" data-i18n="skills.title">Habilidades &amp; Tecnologias
                     </h2>
-                    <p class="section-subtitle" data-i18n="skills.subtitle">Tecnologias e ferramentas que utilizo para
+                    <p class="skills-subtitle" data-i18n="skills.subtitle">Tecnologias e ferramentas que utilizo para
                         criar soluções modernas</p>
-                </div>
+                </header>
 
-                <!-- Card destaque — IA Estruturada -->
-                <div class="ia-highlight">
-                    <div class="ia-header">
-                        <div class="ia-icon">
-                            <i data-lucide="brain"></i>
-                        </div>
-                        <div class="ia-title-wrapper">
-                            <h3 data-i18n="skills.ia.title">IA Estruturada</h3>
-                            <span class="ia-badge">
-                                <i data-lucide="zap"></i> <span data-i18n="skills.ia.badge">Diferencial</span>
-                            </span>
-                        </div>
-                    </div>
-                    <p class="ia-description" data-i18n="skills.ia.description">Desenvolvimento assistido por
-                        inteligência artificial</p>
-                    <p class="ia-text" data-i18n="skills.ia.text" data-i18n-html><strong>Abordagem única:</strong>
-                        Estruturo projetos corretamente utilizando IA
-                        como ferramenta de apoio no desenvolvimento componentizado e modular.</p>
-
-                    <div class="ia-features">
-                        <div class="ia-feature">
-                            <div class="ia-feature-icon">
-                                <i data-lucide="puzzle"></i>
-                            </div>
-                            <div class="ia-feature-body">
-                                <div class="feature-title" data-i18n="skills.ia.feature.1">Arquitetura Componentizada
-                                </div>
-                                <p data-i18n="skills.ia.feature.1.desc">Estruturação modular e escalável</p>
-                            </div>
-                        </div>
-                        <div class="ia-feature">
-                            <div class="ia-feature-icon">
-                                <i data-lucide="graduation-cap"></i>
-                            </div>
-                            <div class="ia-feature-body">
-                                <div class="feature-title" data-i18n="skills.ia.feature.2">Aprendizado Contínuo</div>
-                                <p data-i18n="skills.ia.feature.2.desc">Crescimento técnico constante</p>
-                            </div>
-                        </div>
-                        <div class="ia-feature">
-                            <div class="ia-feature-icon">
-                                <i data-lucide="code-2"></i>
-                            </div>
-                            <div class="ia-feature-body">
-                                <div class="feature-title" data-i18n="skills.ia.feature.3">Code Review Assistido</div>
-                                <p data-i18n="skills.ia.feature.3.desc">Refatoração com suporte de IA</p>
-                            </div>
-                        </div>
-                        <div class="ia-feature">
-                            <div class="ia-feature-icon">
-                                <i data-lucide="refresh-cw"></i>
-                            </div>
-                            <div class="ia-feature-body">
-                                <div class="feature-title" data-i18n="skills.ia.feature.4">Workflow Integrado</div>
-                                <p data-i18n="skills.ia.feature.4.desc">IA no processo de desenvolvimento</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Grid de categorias de skills -->
                 <div class="skills-categories">
                     <!-- Frontend -->
-                    <div class="skill-category skill-category-frontend">
-                        <div class="skill-category-header">
-                            <div class="skill-category-icon skill-icon--purple">
-                                <i data-lucide="monitor"></i>
-                            </div>
-                            <div>
-                                <h3 data-i18n="skills.frontend.title">Desenvolvimento Frontend</h3>
-                                <p data-i18n="skills.frontend.desc">Interfaces modernas e responsivas</p>
-                            </div>
+                    <section class="skill-group" aria-labelledby="skills-frontend-title">
+                        <div class="skill-group-head">
+                            <i data-lucide="monitor" aria-hidden="true"></i>
+                            <h3 id="skills-frontend-title" data-i18n="skills.frontend.title">Frontend</h3>
                         </div>
-                        <div class="skills-grid">
-                            <div class="skill-item"><span class="skill-name">React</span></div>
-                            <div class="skill-item"><span class="skill-name">Vue</span></div>
-                            <div class="skill-item"><span class="skill-name">Next.js</span></div>
-                            <div class="skill-item"><span class="skill-name">Nuxt.js</span></div>
-                            <div class="skill-item"><span class="skill-name">Tailwind CSS</span></div>
-                            <div class="skill-item"><span class="skill-name">TypeScript</span></div>
-                        </div>
-                    </div>
+                        <p class="skill-group-desc" data-i18n="skills.frontend.desc">Interfaces modernas e responsivas
+                        </p>
+                        <ul class="skill-list">
+                            <li>React</li>
+                            <li>Vue</li>
+                            <li>Next.js</li>
+                            <li>Nuxt.js</li>
+                            <li>TypeScript</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
+                    </section>
 
-                    <!-- Backend & BaaS -->
-                    <div class="skill-category skill-category-backend">
-                        <div class="skill-category-header">
-                            <div class="skill-category-icon skill-icon--blue">
-                                <i data-lucide="database"></i>
-                            </div>
-                            <div>
-                                <h3 data-i18n="skills.backend.title">Backend &amp; BaaS</h3>
-                                <p data-i18n="skills.backend.desc">APIs, banco de dados e infraestrutura</p>
-                            </div>
+                    <!-- Backend & dados -->
+                    <section class="skill-group" aria-labelledby="skills-backend-title">
+                        <div class="skill-group-head">
+                            <i data-lucide="database" aria-hidden="true"></i>
+                            <h3 id="skills-backend-title" data-i18n="skills.backend.title">Backend &amp; dados</h3>
                         </div>
-                        <div class="skills-grid">
-                            <div class="skill-item"><span class="skill-name">Node.js</span></div>
-                            <div class="skill-item"><span class="skill-name">Supabase</span></div>
-                            <div class="skill-item"><span class="skill-name">Firebase</span></div>
-                            <div class="skill-item"><span class="skill-name">PostgreSQL</span></div>
-                            <div class="skill-item"><span class="skill-name">REST APIs</span></div>
-                        </div>
-                    </div>
+                        <p class="skill-group-desc" data-i18n="skills.backend.desc">APIs, banco de dados e
+                            infraestrutura</p>
+                        <ul class="skill-list">
+                            <li>Node.js</li>
+                            <li>PostgreSQL</li>
+                            <li>Supabase</li>
+                            <li>Firebase</li>
+                            <li>REST APIs</li>
+                        </ul>
+                    </section>
 
-                    <!-- Ferramentas Essenciais -->
-                    <div class="skill-category skill-category-tools">
-                        <div class="skill-category-header">
-                            <div class="skill-category-icon skill-icon--green">
-                                <i data-lucide="wrench"></i>
-                            </div>
-                            <div>
-                                <h3 data-i18n="skills.tools.title">Ferramentas Essenciais</h3>
-                                <p data-i18n="skills.tools.desc">Workflow otimizado</p>
-                            </div>
+                    <!-- Ferramentas -->
+                    <section class="skill-group" aria-labelledby="skills-tools-title">
+                        <div class="skill-group-head">
+                            <i data-lucide="wrench" aria-hidden="true"></i>
+                            <h3 id="skills-tools-title" data-i18n="skills.tools.title">Ferramentas</h3>
                         </div>
-                        <div class="skills-grid">
-                            <div class="skill-item"><span class="skill-name">Git/GitHub</span></div>
-                            <div class="skill-item"><span class="skill-name">Vercel</span></div>
-                            <div class="skill-item"><span class="skill-name">Figma</span></div>
-                            <div class="skill-item"><span class="skill-name">VS Code</span></div>
-                        </div>
-                    </div>
+                        <p class="skill-group-desc" data-i18n="skills.tools.desc">Workflow otimizado</p>
+                        <ul class="skill-list">
+                            <li>Git/GitHub</li>
+                            <li>Vercel</li>
+                            <li>Figma</li>
+                            <li>VS Code</li>
+                        </ul>
+                    </section>
                 </div>
-
-
             </div>
         </section>
-        <!-- Projects Section -->
+
         <section id="projetos" class="proj-section" aria-label="Projetos">
 
             <!-- ── Header intro (fullscreen) ── -->

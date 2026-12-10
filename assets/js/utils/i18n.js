@@ -71,29 +71,13 @@ const translations = {
     // Skills Section
     "skills.title": "Habilidades & Tecnologias",
     "skills.subtitle":
-      "Tecnologias e ferramentas que utilizo para criar soluções modernas",
-    "skills.ia.title": "IA Estruturada",
-    "skills.ia.badge": "Diferencial",
-    "skills.ia.description":
-      "Desenvolvimento de software com suporte de inteligência artificial",
-    "skills.ia.text":
-      "<strong>Abordagem única:</strong> Utilizo IA como copiloto para estruturar sistemas modulares, escaláveis e bem arquitetados.",
-    "skills.ia.feature.1": "Arquitetura Componentizada",
-    "skills.ia.feature.1.desc": "Estruturação modular e escalável",
-    "skills.ia.feature.2": "Aprendizado Contínuo",
-    "skills.ia.feature.2.desc": "Crescimento técnico constante",
-    "skills.ia.feature.3": "Code Review Assistido",
-    "skills.ia.feature.3.desc": "Refatoração com suporte de IA",
-    "skills.ia.feature.4": "Workflow Integrado",
-    "skills.ia.feature.4.desc": "IA no processo de desenvolvimento",
-    "skills.frontend.title": "Desenvolvimento Frontend",
+      "As ferramentas que uso para levar um projeto do design à produção.",
+    "skills.frontend.title": "Frontend",
     "skills.frontend.desc": "Interfaces modernas e responsivas",
-    "skills.backend.title": "Backend & BaaS",
+    "skills.backend.title": "Backend & dados",
     "skills.backend.desc": "APIs, banco de dados e infraestrutura",
-    "skills.tools.title": "Ferramentas Essenciais",
-    "skills.tools.desc": "Workflow otimizado",
-    "skills.learning.title": "Aprendendo Atualmente",
-    "skills.learning.desc": "Sempre em evolução, explorando novas tecnologias",
+    "skills.tools.title": "Ferramentas",
+    "skills.tools.desc": "Do versionamento ao deploy",
 
     // Projects Section
     "projects.title": "Meus Projetos",
@@ -235,28 +219,13 @@ const translations = {
     // Skills Section
     "skills.title": "Skills & Technologies",
     "skills.subtitle":
-      "Technologies and tools I use to create modern solutions",
-    "skills.ia.title": "Structured AI",
-    "skills.ia.badge": "Differentiator",
-    "skills.ia.description": "AI-assisted development",
-    "skills.ia.text":
-      "<strong>Unique approach:</strong> I structure projects correctly using AI as a support tool in componentized and modular development.",
-    "skills.ia.feature.1": "Componentized Architecture",
-    "skills.ia.feature.1.desc": "Modular and scalable structuring",
-    "skills.ia.feature.2": "Continuous Learning",
-    "skills.ia.feature.2.desc": "Constant technical growth",
-    "skills.ia.feature.3": "Assisted Code Review",
-    "skills.ia.feature.3.desc": "Refactoring with AI support",
-    "skills.ia.feature.4": "Integrated Workflow",
-    "skills.ia.feature.4.desc": "AI in the development process",
-    "skills.frontend.title": "Frontend Development",
+      "The tools I use to take a project from design to production.",
+    "skills.frontend.title": "Frontend",
     "skills.frontend.desc": "Modern and responsive interfaces",
-    "skills.backend.title": "Backend & BaaS",
+    "skills.backend.title": "Backend & data",
     "skills.backend.desc": "APIs, databases and infrastructure",
-    "skills.tools.title": "Essential Tools",
-    "skills.tools.desc": "Optimized workflow",
-    "skills.learning.title": "Currently Learning",
-    "skills.learning.desc": "Always evolving, exploring new technologies",
+    "skills.tools.title": "Tools",
+    "skills.tools.desc": "From version control to deploy",
 
     // Projects Section
     "projects.title": "My Projects",
